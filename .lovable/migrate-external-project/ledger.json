@@ -1,0 +1,11 @@
+[
+ {"capability":"code","source":"planit-code.zip","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"schema","source":"drizzle/migrations 0000-0016","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"records","source":"previous backend","outcome":"migrate","status":"pending","next_action":"user exports tables as CSV/JSON"},
+ {"capability":"auth identities","source":"email/password","outcome":"migrate","status":"pending","next_action":"user exports users (email, original id); imported users verify email and set new password"},
+ {"capability":"authorization","source":"RLS policies","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"realtime tasks","source":"supabase_realtime publication","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"schedule cleanup_old_tasks","source":"pg_cron","outcome":"migrate","status":"done","next_action":"none (daily 03:43 UTC)"},
+ {"capability":"jira oauth callback","source":"/api/public/jira/callback","outcome":"preserve (dormant)","status":"pending","next_action":"Atlassian credentials + redirect URI update when re-enabled"},
+ {"capability":"verification","source":"-","outcome":"verify","status":"in_progress","next_action":"browser check"}
+]
